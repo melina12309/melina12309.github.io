@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>Melina on Camera · UGC Portfolio</title>
-<meta name="description" content="UGC portfolio of Melina Giorgalletou: talking-head explainers, product demos, skits and tutorials for tech and marketing brands.">
-<meta property="og:title" content="Melina on Camera · UGC Portfolio">
+<title>Melina Giorgalletou | Videos</title>
+<meta name="description" content="Videos concepted, shot and edited by Melina Giorgalletou: skits, trends and creator-style content.">
+<meta property="og:title" content="Melina Giorgalletou | Videos">
 <meta property="og:description" content="Explainers, product demos, skits and tutorials, filmed and edited by Melina Giorgalletou.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -222,7 +222,7 @@
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <div class="label">UGC creator · Stockholm · English &amp; Greek</div>
+        <div class="label">Based in Stockholm</div>
         <h1>Hi, I'm <em>Melina.</em><br>I make videos that <span class="rot" id="rot"><span>explain.</span></span></h1>
         <p class="sub">Skits, trends and creator-style content.</p>
         <p class="lede">I write the hook, film it and edit it. Everything on this page is real work, from brand accounts and my own.</p>
@@ -425,7 +425,7 @@
     const f = e.target, st = $('#f-status'), btn = $('#f-send');
     if (!f.name.value.trim() || !f.email.value.includes('@') || !f.message.value.trim()) { st.textContent = 'Add your name, email and a short message, then send.'; return; }
     btn.disabled = true; st.textContent = 'Sending…';
-    const body = { name: f.name.value, email: f.email.value, brand: f.brand.value, type: f.type.value, message: f.message.value, _honey: f._honey.value, _subject: 'UGC enquiry from ' + f.name.value, _template: 'table', _captcha: 'false' };
+    const body = { name: f.name.value, email: f.email.value, brand: f.brand.value, type: f.type.value, message: f.message.value, _honey: f._honey.value, _subject: 'Enquiry from ' + f.name.value, _template: 'table', _captcha: 'false' };
     try {
       const r = await fetch('https://formsubmit.co/ajax/melinageorgalletou@outlook.com', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(body) });
       const j = await r.json().catch(() => ({}));
