@@ -218,7 +218,7 @@
       <div class="arch">
         <div class="photo"><img src="headshot.jpg" alt="Portrait of Melina Giorgalletou" width="900" height="900"></div>
         <div class="frame">
-          <video id="heroVid" src="ugc/media/Dd6lyiZMoOu.mp4" poster="ugc/media/Dd6lyiZMoOu.jpg" muted playsinline loop autoplay preload="metadata"></video>
+          <video id="heroVid" src="ugc/media/prev/Dd6lyiZMoOu.mp4" poster="ugc/media/Dd6lyiZMoOu.jpg" muted playsinline loop autoplay preload="metadata"></video>
           <button class="sound" id="sound" type="button">Sound off</button>
         </div>
         <div class="chip-rec"><i></i><b>Recording</b></div>
@@ -297,9 +297,9 @@
         <h3>A creator program and content engine, built from zero</h3>
         <dl class="steps">
           <dt>The idea</dt><dd>Launch Heyflow's creator program and build one content system for organic and paid, so every concept gets tested on social before it becomes an ad.</dd>
-          <dt>What I made</dt><dd>I kicked off the creator program, wrote the briefs, and concepted, shot and edited 20+ organic and paid videos myself, from skits to tutorials.</dd>
+          <dt>What I made</dt><dd>I kicked off the creator program, wrote the briefs, and concepted, shot and edited 40+ organic and paid videos myself, from skits to tutorials.</dd>
         </dl>
-        <div class="nums"><div><b>10</b><span>creators signed in 3 months</span></div><div><b>20+</b><span>videos concepted, shot and edited</span></div></div>
+        <div class="nums"><div><b>10</b><span>creators signed in 3 months</span></div><div><b>40+</b><span>videos concepted, shot and edited</span></div></div>
         <div class="clips" data-ids="Derd1x9NcTr,7706858126942702870,De9hgr2tjJC"></div>
       </article>
     </div>
@@ -384,6 +384,7 @@
   const heroVid = document.getElementById('heroVid'), sound = document.getElementById('sound');
   if (reduce) { heroVid.removeAttribute('autoplay'); heroVid.pause(); }
   sound.addEventListener('click', () => {
+    if (heroVid.src.includes('/prev/')) heroVid.src = 'ugc/media/Dd6lyiZMoOu.mp4';
     heroVid.muted = !heroVid.muted;
     if (!heroVid.muted) heroVid.play();
     sound.textContent = heroVid.muted ? 'Sound off' : 'Sound on';
@@ -404,7 +405,7 @@
       <span class="shade"></span><span class="tag">${esc(v.brand)} · ${plat(v)}</span>
       <span class="info"><span class="t">${esc(v.hook)}</span></span>
     </a>`).join('');
-  const start = c => { const vid = c.querySelector('video'); if (!vid.src) vid.src = 'ugc/media/' + c.dataset.id + '.mp4'; vid.play().then(() => c.classList.add('playing')).catch(() => {}); };
+  const start = c => { const vid = c.querySelector('video'); if (!vid.src) vid.src = 'ugc/media/prev/' + c.dataset.id + '.mp4'; vid.play().then(() => c.classList.add('playing')).catch(() => {}); };
   const stop = c => { c.classList.remove('playing'); c.querySelector('video').pause(); };
   if (!reduce && 'IntersectionObserver' in window) {
     const vio = new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? start(e.target) : stop(e.target)), { threshold: 0.6 });

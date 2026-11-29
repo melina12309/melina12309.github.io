@@ -245,7 +245,7 @@
 
 <section class="block" id="hooks">
   <div class="wrap">
-    <div class="head"><div><div class="label">Hooks I wrote</div><h2>Pick a <em>hook.</em></h2></div><p>Every video here starts with a line I wrote. Tap one to watch the rest.</p></div>
+    <div class="head"><div><div class="label">Hooks I wrote</div><h2>Go on, <em>pick one</em> 🎀</h2></div><p>Every video here starts with a line I wrote. Tap your favorite and it'll play right here.</p></div>
     <div class="hooks">
       <ol class="hooklist" id="hooklist"></ol>
       <div class="phone-col">
@@ -319,7 +319,7 @@
   const V = window.UGC || [];
   const $ = (s) => document.querySelector(s), $$ = (s) => [...document.querySelectorAll(s)];
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const src = (v) => 'media/' + v.id + '.mp4', poster = (v) => 'media/' + v.id + '.jpg';
+  const src = (v) => 'media/' + v.id + '.mp4', prev = (v) => 'media/prev/' + v.id + '.mp4', poster = (v) => 'media/' + v.id + '.jpg';
   const k = (n) => n >= 1000 ? (n / 1000).toFixed(n >= 10000 ? 0 : 1).replace(/\.0$/, '') + 'k' : String(n);
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const FORMATS = { explainer: 'Explainers', demo: 'Product demos', tutorial: 'Tutorials', screen: 'Screen & voiceover', skit: 'Skits & trends', interview: 'Street interviews', lifestyle: 'Lifestyle & ASMR', motion: 'Motion design', offduty: 'Off duty' };
@@ -339,7 +339,7 @@
   // arch: cross-fade between hero videos
   const heroes = V.filter((v) => v.hero);
   let hi = 0, front = $('#archA'), back = $('#archB');
-  function setArch(v, el) { el.poster = poster(v); el.src = src(v); }
+  function setArch(v, el) { el.poster = poster(v); el.src = prev(v); }
   function archLabel(v) { $('#archLabel').textContent = FORMATS[v.format].replace(/s$/, '').replace('Skits & trend', 'Skit'); $('#archBrand').textContent = v.brand; }
   if (heroes.length) {
     setArch(heroes[0], front); archLabel(heroes[0]);
@@ -388,7 +388,7 @@
   $$('.card').forEach((c) => {
     const vid = c.querySelector('video'), v = V.find((x) => x.id === c.dataset.id);
     if (canHover && !reduced) {
-      c.addEventListener('mouseenter', () => { if (!vid.src) vid.src = src(v); vid.currentTime = Math.min(2, (v.dur || 4) / 4); vid.play().then(() => c.classList.add('playing')).catch(() => {}); });
+      c.addEventListener('mouseenter', () => { if (!vid.src) vid.src = prev(v); vid.currentTime = 0; vid.play().then(() => c.classList.add('playing')).catch(() => {}); });
       c.addEventListener('mouseleave', () => { vid.pause(); c.classList.remove('playing'); });
     }
     c.addEventListener('click', () => { const list = visible(); openPlayer(list.indexOf(v), list); });
