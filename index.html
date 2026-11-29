@@ -141,6 +141,10 @@
     .clips img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s; }
     .clips a:hover img { transform: scale(1.04); }
     .clips a::after { content: "▶"; position: absolute; left: 8px; bottom: 6px; color: #fff; font-size: .75rem; text-shadow: 0 1px 4px rgba(0,0,0,.6); }
+    .shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 10px; }
+    .shots a { aspect-ratio: 4 / 5; border-radius: 10px; overflow: hidden; background: #ddd; }
+    .shots img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s; }
+    .shots a:hover img { transform: scale(1.04); }
     .reel { --gut: max(24px, calc((100vw - var(--max)) / 2 + 24px)); display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gut); padding: 4px var(--gut) 20px; scrollbar-width: none; }
     .reel::-webkit-scrollbar { display: none; }
     .card { position: relative; flex: 0 0 200px; text-align: left; border-radius: 18px; overflow: hidden; background: var(--wash); aspect-ratio: 9 / 16; scroll-snap-align: start; text-decoration: none; transition: transform .25s cubic-bezier(.2,.8,.2,1), box-shadow .25s; }
@@ -267,6 +271,7 @@
         </dl>
         <div class="nums"><div><b>3x</b><span>Reel reach in two months</span></div><div><b>+28%</b><span>save and share rate</span></div><div><b>+22%</b><span>link clicks, month over month</span></div></div>
         <div class="clips" data-ids="DK7eQKctVgU,DLXN1zTNbH5,DLxGYRyNq0U"></div>
+        <div class="shots"><a href="https://www.instagram.com/p/DG0M4_LNud2/" target="_blank" rel="noopener"><img src="work/hpb-oscars.jpg" alt="Skincare secrets behind the Oscars" loading="lazy"></a><a href="https://www.instagram.com/p/DLkjnggtZKw/" target="_blank" rel="noopener"><img src="work/hpb-summer-bag.jpg" alt="What's in my summer bag?" loading="lazy"></a><a href="https://www.instagram.com/p/DM-rR8JTx7G/" target="_blank" rel="noopener"><img src="work/hpb-claw.jpg" alt="The Honestly Pure approval process" loading="lazy"></a><a href="https://www.instagram.com/p/DNc-NzWzfff/" target="_blank" rel="noopener"><img src="work/hpb-back-to-school.jpg" alt="Back-to-school skin rehab" loading="lazy"></a></div>
       </article>
       <article class="case fade">
         <div class="label">Supernormal · AI / Tech · 2025–2026</div>
