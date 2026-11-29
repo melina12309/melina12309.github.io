@@ -58,7 +58,7 @@
     .arch { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; width: 100%; max-width: 440px; justify-self: end; align-items: center; }
     .arch .photo, .arch .frame { position: relative; aspect-ratio: 9 / 16; border-radius: 22px; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(0,0,0,.5); }
     .arch .photo { background: var(--wash); transform: rotate(-3deg) translateY(-18px); }
-    .arch .photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; }
+    .arch .photo img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
     .arch .frame { background: #111; transform: rotate(3deg) translateY(18px); }
     .arch video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
     .chip-rec { position: absolute; right: -14px; bottom: -8px; white-space: nowrap; background: var(--paper); border-radius: 12px; box-shadow: 0 12px 30px -12px rgba(0,0,0,.35); padding: 12px 16px; font-size: .85rem; display: flex; align-items: center; gap: 10px; z-index: 2; }
@@ -222,7 +222,7 @@
         </div>
       </div>
       <div class="arch">
-        <div class="photo"><img src="headshot.jpg" alt="Portrait of Melina Giorgalletou" width="900" height="900"></div>
+        <div class="photo"><img src="gallery.jpg" alt="Melina Giorgalletou in an art gallery" width="900" height="1600"></div>
         <div class="frame">
           <video id="heroVid" src="ugc/media/prev/DejjNvtNNqZ.mp4" poster="ugc/media/DejjNvtNNqZ.jpg" muted playsinline loop autoplay preload="metadata"></video>
           <button class="sound" id="sound" type="button">Sound off</button>
