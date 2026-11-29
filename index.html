@@ -224,7 +224,7 @@
       <div class="arch">
         <div class="photo"><img src="headshot.jpg" alt="Portrait of Melina Giorgalletou" width="900" height="900"></div>
         <div class="frame">
-          <video id="heroVid" src="ugc/media/prev/hero-skincare.mp4" poster="ugc/media/hero-skincare.jpg" muted playsinline loop autoplay preload="metadata"></video>
+          <video id="heroVid" src="ugc/media/prev/DejjNvtNNqZ.mp4" poster="ugc/media/DejjNvtNNqZ.jpg" muted playsinline loop autoplay preload="metadata"></video>
           <button class="sound" id="sound" type="button">Sound off</button>
         </div>
         <div class="chip-rec"><i></i><b>Recording</b></div>
@@ -391,7 +391,7 @@
   const heroVid = document.getElementById('heroVid'), sound = document.getElementById('sound');
   if (reduce) { heroVid.removeAttribute('autoplay'); heroVid.pause(); }
   sound.addEventListener('click', () => {
-    if (heroVid.src.includes('/prev/')) { heroVid.src = 'ugc/media/DLpyi8Jtdey.mp4'; heroVid.addEventListener('loadedmetadata', () => { heroVid.currentTime = 12; }, { once: true }); }
+    if (heroVid.src.includes('/prev/')) { heroVid.src = 'ugc/media/DejjNvtNNqZ.mp4'; heroVid.addEventListener('loadedmetadata', () => { heroVid.currentTime = 1.2; }, { once: true }); }
     heroVid.muted = !heroVid.muted;
     if (!heroVid.muted) heroVid.play();
     sound.textContent = heroVid.muted ? 'Sound off' : 'Sound on';
@@ -400,7 +400,7 @@
   // videos: curated picks, play while on screen
   const track = document.getElementById('reelTrack');
   const byId = {}; (window.UGC || []).forEach(v => byId[v.id] = v);
-  const pickIds = ['7706918198242757910', '7636841323512794390', 'DPCIF-Vgi-5', 'DejjNvtNNqZ', '7623760635150486806', '7551057723706592544',
+  const pickIds = ['7706918198242757910', '7636841323512794390', 'DPCIF-Vgi-5', '7712491924862651670', '7623760635150486806', '7551057723706592544',
     'DdrNuelMa_D', '7611552059304709398', '7556205655204449558', 'Dfml1_xxPa4', '7602292162457324803', '7577164970048130306'];
   const picks = pickIds.map(id => byId[id]).filter(Boolean);
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
