@@ -297,12 +297,12 @@
       <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="send full"><span class="status" id="f-status" role="status"></span><button class="btn" type="submit" id="f-send">Send message</button></div>
     </form>
-    <p class="alt">Prefer email? <button type="button" id="copyEmail">Copy my address</button> · <a href="https://www.linkedin.com/in/melina-giorgalletou/" target="_blank" rel="noopener">LinkedIn</a></p>
+    <p class="alt">Prefer email? <button type="button" id="copyEmail">Copy my address</button> or find me on <a href="https://www.linkedin.com/in/melina-giorgalletou/" target="_blank" rel="noopener">LinkedIn</a></p>
     <div class="copied" id="copied"></div>
   </div>
 </section>
 
-<footer><div class="wrap"><span>© Melina Giorgalletou · <a href="../">melina12309.github.io</a></span><span>Videos shown as work samples. Brands own their accounts and logos.</span></div></footer>
+<footer><div class="wrap"><span>© Melina Giorgalletou&emsp;<a href="../">melina12309.github.io</a></span><span>Videos shown as work samples. Brands own their accounts and logos.</span></div></footer>
 
 <div class="player" id="player" hidden role="dialog" aria-modal="true" aria-label="Video player">
   <button class="x" type="button" id="pClose" aria-label="Close">×</button>
@@ -400,7 +400,7 @@
   function show() {
     const v = list[idx]; pv.poster = poster(v); pv.src = src(v); pv.muted = false; pv.play().catch(() => {});
     $('#pCount').textContent = `${idx + 1} / ${list.length}`;
-    const meta = `<div class="label">${esc(v.brand)} · ${esc(FORMATS[v.format])}</div>`;
+    const meta = `<div class="label">${esc(v.brand)}, ${esc(FORMATS[v.format])}</div>`;
     $('#pSide').innerHTML = `${meta}<h3>${esc(v.hook)}</h3><p>${esc(v.about || '')}</p><div class="nums">${v.dur ? `<span>${v.dur}s<small>length</small></span>` : ''}<span>${v.platform === 'instagram' ? 'Instagram' : 'TikTok'}<small>posted on</small></span></div><a href="${esc(v.url)}" target="_blank" rel="noopener">See it on ${v.platform === 'instagram' ? 'Instagram' : 'TikTok'} ↗</a>`;
     $('#pMob').innerHTML = `<b>${esc(v.hook)}</b>${esc(v.brand)}<div class="hint">swipe up for the next one</div>`;
   }
