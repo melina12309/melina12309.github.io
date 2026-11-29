@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Melina Giorgalletou · AI Marketing Specialist</title>
-  <meta name="description" content="Melina Giorgalletou, AI marketing specialist in Stockholm. Creator programs, Meta ads, short-form video, and AI tools built with Claude Code.">
-  <meta property="og:title" content="Melina Giorgalletou · AI Marketing Specialist">
-  <meta property="og:description" content="Creator programs, Meta ads, short-form video, and AI tools built with Claude Code.">
+  <title>Melina Giorgalletou · Social-First Creative &amp; Creator Marketer</title>
+  <meta name="description" content="Melina Giorgalletou, social-first creative and creator marketer in Stockholm. Platform-native ideas, creator-led content and short-form video for TikTok and Instagram.">
+  <meta property="og:title" content="Melina Giorgalletou · Social-First Creative &amp; Creator Marketer">
+  <meta property="og:description" content="Platform-native ideas, creator-led content and short-form video for TikTok and Instagram.">
   <meta property="og:image" content="https://melina12309.github.io/headshot.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -117,8 +117,8 @@
     @media (max-width: 860px) { .menu { grid-template-columns: 1fr; padding: 36px 24px; } }
 
     /* selected work */
-    .work { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
-    .case { background: var(--wash); border-radius: 22px; padding: 32px; display: flex; flex-direction: column; min-height: 280px; transition: transform .25s cubic-bezier(.2,.8,.2,1), box-shadow .25s; }
+    .work { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; align-items: start; }
+    .case { background: var(--wash); border-radius: 22px; padding: 32px; display: flex; flex-direction: column; transition: transform .25s cubic-bezier(.2,.8,.2,1), box-shadow .25s; }
     .case:hover { transform: translateY(-4px); box-shadow: 0 22px 40px -26px rgba(0,0,0,.4); }
     .case h3 { font-size: 1.55rem; line-height: 1.2; margin: 12px 0 10px; }
     .case p { color: var(--body); font-size: .94rem; }
@@ -129,6 +129,18 @@
     @media (max-width: 760px) { .work { grid-template-columns: 1fr; } .case { min-height: 0; padding: 26px; } }
 
     /* reel */
+    .vgrid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
+    .vgrid .card { flex: none; }
+    @media (max-width: 960px) { .vgrid { grid-template-columns: repeat(3, 1fr); } }
+    @media (max-width: 520px) { .vgrid { grid-template-columns: repeat(2, 1fr); gap: 10px; } }
+    .steps { margin-top: 6px; }
+    .steps dt { font-family: var(--mono); font-size: .64rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-top: 14px; }
+    .steps dd { color: var(--body); font-size: .94rem; margin-top: 2px; }
+    .clips { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 24px; }
+    .clips a { position: relative; aspect-ratio: 9 / 16; border-radius: 12px; overflow: hidden; background: #ddd; }
+    .clips img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s; }
+    .clips a:hover img { transform: scale(1.04); }
+    .clips a::after { content: "▶"; position: absolute; left: 8px; bottom: 6px; color: #fff; font-size: .75rem; text-shadow: 0 1px 4px rgba(0,0,0,.6); }
     .reel { --gut: max(24px, calc((100vw - var(--max)) / 2 + 24px)); display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gut); padding: 4px var(--gut) 20px; scrollbar-width: none; }
     .reel::-webkit-scrollbar { display: none; }
     .card { position: relative; flex: 0 0 200px; text-align: left; border-radius: 18px; overflow: hidden; background: var(--wash); aspect-ratio: 9 / 16; scroll-snap-align: start; text-decoration: none; transition: transform .25s cubic-bezier(.2,.8,.2,1), box-shadow .25s; }
@@ -176,10 +188,10 @@
   <div class="wrap">
     <a href="#top" class="logo">Melina Giorgalletou</a>
     <ul class="nav-links">
+      <li><a href="#videos">Videos</a></li>
+      <li><a href="#work">Selected work</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#ai">AI</a></li>
-      <li><a href="#work">Selected work</a></li>
-      <li><a href="ugc/">Videos</a></li>
       <li><a href="portfolio/">Portfolio</a></li>
     </ul>
     <a href="#contact" class="btn sm">Get in touch</a>
@@ -192,10 +204,10 @@
       <div>
         <div class="label">Stockholm · Open to relocation</div>
         <h1>Hi, I'm Melina.</h1>
-        <div class="sub">AI marketing specialist</div>
-        <p class="lede">I'm a marketer with four years across AI, fintech and beauty. I've built creator programs, run Meta and TikTok ads in six markets, and made a lot of the content myself on camera. I use AI in all of it, from scripting videos to building the dashboards and reports my teams run on.</p>
+        <div class="sub">Social-first creative &amp; creator marketer</div>
+        <p class="lede">I come up with ideas that feel native to TikTok and Instagram, then bring them to life with creators or on camera myself. Four years across beauty, fintech and AI tech, and a journalism background that taught me to tell a story in the first two seconds.</p>
         <div class="ctas">
-          <a href="#experience" class="btn">See my work →</a>
+          <a href="#videos" class="btn">See my work →</a>
           <a href="mailto:melinageorgalletou@outlook.com" class="btn ghost">Email me</a>
         </div>
       </div>
@@ -210,10 +222,10 @@
     </div>
 
     <div class="stats fade">
-      <div class="stat"><div class="n">$200K+</div><div class="k">quarterly creator budget managed</div></div>
-      <div class="stat"><div class="n">40+</div><div class="k">creator partnerships run end to end</div></div>
       <div class="stat"><div class="n">60+</div><div class="k">short-form videos made, on camera</div></div>
-      <div class="stat"><div class="n">6</div><div class="k">global markets run at once</div></div>
+      <div class="stat"><div class="n">40+</div><div class="k">creator partnerships run end to end</div></div>
+      <div class="stat"><div class="n">3x</div><div class="k">Reel reach in two months for a beauty brand</div></div>
+      <div class="stat"><div class="n">6</div><div class="k">global markets, each with its own creative</div></div>
     </div>
   </div>
   <div class="brands">
@@ -223,6 +235,71 @@
     </div>
   </div>
 </header>
+
+
+
+
+
+<section class="block" id="videos">
+  <div class="wrap">
+    <div class="head fade">
+      <div><div class="label">Creative · TikTok &amp; Instagram</div><h2>Videos I've made</h2></div>
+      <p>Concepts, scripts, filming and edits, all mine. Skits, explainers and creator-style content for four brands.</p>
+    </div>
+    <div class="vgrid" id="reelTrack" aria-label="Video reel"></div>
+    <a href="ugc/" class="morelink fade">Watch all 60 videos →</a>
+  </div>
+</section>
+
+<section class="block" id="work">
+  <div class="wrap">
+    <div class="head fade">
+      <div><div class="label">Case studies</div><h2>Selected work</h2></div>
+      <p>The idea behind each project, what I made, and what happened.</p>
+    </div>
+    <div class="work">
+      <article class="case fade">
+        <div class="label">Honestly Pure Beauty · Beauty · 2025</div>
+        <h3>Reels-first social for a Nordic beauty brand</h3>
+        <dl class="steps">
+          <dt>The idea</dt><dd>Plan Instagram and TikTok as one calendar built around Reels, with the founders and UGC creators on camera so the brand felt personal.</dd>
+          <dt>What I made</dt><dd>I art-directed campaign shoots with photographers, models and stylists, cast UGC creators from brief to final edit, and produced 20+ organic and paid assets a month.</dd>
+        </dl>
+        <div class="nums"><div><b>3x</b><span>Reel reach in two months</span></div><div><b>+28%</b><span>save and share rate</span></div><div><b>+22%</b><span>link clicks, month over month</span></div></div>
+      </article>
+      <article class="case fade">
+        <div class="label">Supernormal · AI / Tech · 2025–2026</div>
+        <h3>Creators who react to culture the same day</h3>
+        <dl class="steps">
+          <dt>The idea</dt><dd>Brief creators on culture moments so they could jump on a trend the same day, and pay a flat fee plus a per-view bonus so spend followed what people actually watched.</dd>
+          <dt>What I made</dt><dd>I sourced 40+ creators on TikTok, Instagram, YouTube and LinkedIn, wrote briefs that left room for each creator's own voice, and turned the best posts into Partnership Ads.</dd>
+        </dl>
+        <div class="nums"><div><b>40+</b><span>creators</span></div><div><b>$200K+</b><span>quarterly budget</span></div></div>
+        <div class="clips" data-ids="7636841323512794390,7613488048730393878,7602659489610730774"></div>
+      </article>
+      <article class="case fade">
+        <div class="label">IQ Option · Fintech · 2022–2025</div>
+        <h3>One campaign, made local for six markets</h3>
+        <dl class="steps">
+          <dt>The idea</dt><dd>Adapt every campaign to the culture of each market in LATAM, Asia and the EU, and test AI-made visuals against our standard creative.</dd>
+          <dt>What I made</dt><dd>I planned 20+ posts and stories a week on Meta and TikTok, coordinated influencer collaborations, and got every piece through compliance review.</dd>
+        </dl>
+        <div class="nums"><div><b>+27%</b><span>AI visuals vs. standard</span></div><div><b>+35%</b><span>engagement</span></div><div><b>−18%</b><span>cost per lead</span></div></div>
+      </article>
+      <article class="case fade">
+        <div class="label">Heyflow · AI / Tech · 2026–now</div>
+        <h3>Organic social good enough to run as ads</h3>
+        <dl class="steps">
+          <dt>The idea</dt><dd>Make organic short-form so native and useful that the best posts can go straight into paid campaigns.</dd>
+          <dt>What I made</dt><dd>I'm building organic social from zero on LinkedIn, TikTok, Instagram and YouTube, leading UGC strategy, and making skits, tutorials, motion graphics and animation.</dd>
+        </dl>
+        <div class="nums"><div><b>4</b><span>platforms</span></div><div><b>0 → 1</b><span>organic strategy</span></div></div>
+        <div class="clips" data-ids="7706918198242757910,DejjNvtNNqZ,7706572105940290838"></div>
+      </article>
+    </div>
+    <a href="portfolio/" class="morelink fade">View the full portfolio →</a>
+  </div>
+</section>
 
 <section class="block" id="experience">
   <div class="wrap">
@@ -246,7 +323,7 @@
       <div>
         <div class="label">AI in my work</div>
         <h2>How I use AI</h2>
-        <p class="intro">Half of it is tools I built so I never have to do the boring parts by hand again. The other half is how I come up with ideas and make content every day.</p>
+        <p class="intro">I build my own tools so I spend less time on reporting and more time on ideas. I also use Claude to brainstorm hooks and sharpen scripts before I film.</p>
         <div class="langs"><span>Claude Code</span><span>Claude</span><span>Claude Design</span><span>Python</span><span>Apify</span><span>BigQuery</span><span>GA4</span><span>PostHog</span><span>Meta Ads Manager</span></div>
       </div>
       <ul>
@@ -259,51 +336,6 @@
       </ul>
     </div>
   </div>
-</section>
-
-<section class="block" id="work">
-  <div class="wrap">
-    <div class="head fade">
-      <div><div class="label">Case studies</div><h2>Selected work</h2></div>
-    </div>
-    <div class="work">
-      <article class="case fade">
-        <div class="label">Supernormal · AI / Tech · 2025–2026</div>
-        <h3>A creator program built from zero</h3>
-        <p>I found the creators, briefed them, paid them per view and tracked every post back to signups.</p>
-        <div class="nums"><div><b>40+</b><span>creators</span></div><div><b>$200K+</b><span>quarterly budget</span></div></div>
-      </article>
-      <article class="case fade">
-        <div class="label">IQ Option · Fintech · 2022–2025</div>
-        <h3>Meta and TikTok ads in six markets</h3>
-        <p>Ads for LATAM, Asia and the EU, each adapted to the market, and every single one checked by compliance first.</p>
-        <div class="nums"><div><b>+35%</b><span>engagement</span></div><div><b>−18%</b><span>cost per lead</span></div></div>
-      </article>
-      <article class="case fade">
-        <div class="label">Heyflow · AI / Tech · 2026–now</div>
-        <h3>Organic social, built from scratch</h3>
-        <p>I'm building organic social from nothing on four platforms, and the best posts get turned into ads.</p>
-        <div class="nums"><div><b>4</b><span>platforms</span></div><div><b>0 → 1</b><span>organic strategy</span></div></div>
-      </article>
-      <article class="case fade">
-        <div class="label">Honestly Pure Beauty · Beauty · 2025</div>
-        <h3>Owned social for a Nordic beauty brand</h3>
-        <p>I worked right next to the founders on content, shoots, UGC creators and Meta ads.</p>
-        <div class="nums"><div><b>3x</b><span>Reel reach</span></div><div><b>+28%</b><span>save and share rate</span></div></div>
-      </article>
-    </div>
-    <a href="portfolio/" class="morelink fade">View the full portfolio →</a>
-  </div>
-</section>
-
-<section class="block" id="videos">
-  <div class="wrap">
-    <div class="head fade">
-      <div><div class="label">Creative</div><h2>Videos I've made</h2></div>
-      <a href="ugc/" class="btn ghost sm">All 60 videos →</a>
-    </div>
-  </div>
-  <div class="reel" id="reelTrack" aria-label="Video reel"></div>
 </section>
 
 <section class="block" id="about">
@@ -351,30 +383,33 @@
     sound.textContent = heroVid.muted ? 'Sound off' : 'Sound on';
   });
 
-  // reel: starred clips, brands mixed
+  // videos: curated picks, play while on screen
   const track = document.getElementById('reelTrack');
-  const hide = ['7569377874529029398', 'DcBNYhRtS-q', 'Dd6lyiZMoOu'];
-  const all = (window.UGC || []).filter(v => v.star && v.brand !== 'Personal' && !hide.includes(v.id));
-  const byBrand = {};
-  all.forEach(v => (byBrand[v.brand] = byBrand[v.brand] || []).push(v));
-  const picks = [];
-  for (let r = 0; picks.length < 12 && r < 20; r++) Object.values(byBrand).forEach(list => { if (list[r] && picks.length < 12) picks.push(list[r]); });
+  const byId = {}; (window.UGC || []).forEach(v => byId[v.id] = v);
+  const pickIds = ['7706918198242757910', '7636841323512794390', 'DejjNvtNNqZ', 'DPCIF-Vgi-5', '7613488048730393878', 'DdrNuelMa_D'];
+  const picks = pickIds.map(id => byId[id]).filter(Boolean);
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const plat = v => v.platform === 'tiktok' ? 'TikTok' : 'Instagram';
   track.innerHTML = picks.map(v => `
     <a class="card" href="ugc/" data-id="${esc(v.id)}">
       <img src="ugc/media/${esc(v.id)}.jpg" alt="" loading="lazy">
       <video muted playsinline loop preload="none"></video>
-      <span class="shade"></span><span class="tag">${esc(v.brand)}</span>
+      <span class="shade"></span><span class="tag">${esc(v.brand)} · ${plat(v)}</span>
       <span class="info"><span class="t">${esc(v.hook)}</span></span>
     </a>`).join('');
   const start = c => { const vid = c.querySelector('video'); if (!vid.src) vid.src = 'ugc/media/' + c.dataset.id + '.mp4'; vid.play().then(() => c.classList.add('playing')).catch(() => {}); };
   const stop = c => { c.classList.remove('playing'); c.querySelector('video').pause(); };
-  const hover = matchMedia('(hover: hover)').matches;
-  if (hover) track.querySelectorAll('.card').forEach(c => { c.addEventListener('mouseenter', () => start(c)); c.addEventListener('mouseleave', () => stop(c)); });
-  if (!hover && !reduce && 'IntersectionObserver' in window) {
-    const vio = new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? start(e.target) : stop(e.target)), { root: track, threshold: 0.9 });
+  if (!reduce && 'IntersectionObserver' in window) {
+    const vio = new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? start(e.target) : stop(e.target)), { threshold: 0.6 });
     track.querySelectorAll('.card').forEach(c => vio.observe(c));
+  } else if (matchMedia('(hover: hover)').matches) {
+    track.querySelectorAll('.card').forEach(c => { c.addEventListener('mouseenter', () => start(c)); c.addEventListener('mouseleave', () => stop(c)); });
   }
+
+  // clips inside case studies
+  document.querySelectorAll('.clips').forEach(box => {
+    box.innerHTML = box.dataset.ids.split(',').filter(id => byId[id]).map(id => `<a href="${esc(byId[id].url)}" target="_blank" rel="noopener" aria-label="${esc(byId[id].hook)}"><img src="ugc/media/${esc(id)}.jpg" alt="" loading="lazy"></a>`).join('');
+  });
 
   // fade in
   if ('IntersectionObserver' in window) {
