@@ -680,7 +680,7 @@ window.UGC = [
   "dur": 8,
   "ts": 1786707019,
   "hookPick": 0,
-  "hero": 1,
+  "hero": 0,
   "star": 1,
   "confirm": true
  },
