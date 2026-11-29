@@ -222,7 +222,7 @@
     </div>
 
     <div class="stats fade">
-      <div class="stat"><div class="n">60+</div><div class="k">short-form videos made, on camera</div></div>
+      <div class="stat"><div class="n">120+</div><div class="k">videos shot and edited by me</div></div>
       <div class="stat"><div class="n">40+</div><div class="k">creator partnerships run end to end</div></div>
       <div class="stat"><div class="n">3x</div><div class="k">Reel reach in two months for a beauty brand</div></div>
       <div class="stat"><div class="n">6</div><div class="k">global markets, each with its own creative</div></div>
@@ -244,10 +244,10 @@
   <div class="wrap">
     <div class="head fade">
       <div><div class="label">Creative · TikTok &amp; Instagram</div><h2>Videos I've made</h2></div>
-      <p>Concepts, scripts, filming and edits, all mine. Skits, explainers and creator-style content for four brands.</p>
+      <p>120+ videos shot and edited by me for in-house teams and agencies. Concepts, scripts, filming and edits, all mine.</p>
     </div>
     <div class="vgrid" id="reelTrack" aria-label="Video reel"></div>
-    <a href="ugc/" class="morelink fade">Watch all 60 videos →</a>
+    <a href="ugc/" class="morelink fade">Watch more videos →</a>
   </div>
 </section>
 
@@ -275,7 +275,7 @@
           <dt>What I made</dt><dd>I sourced 40+ creators on TikTok, Instagram, YouTube and LinkedIn, wrote briefs that left room for each creator's own voice, and turned the best posts into Partnership Ads.</dd>
         </dl>
         <div class="nums"><div><b>40+</b><span>creators</span></div><div><b>$200K+</b><span>quarterly budget</span></div></div>
-        <div class="clips" data-ids="7636841323512794390,7613488048730393878,7602659489610730774"></div>
+        <div class="clips" data-ids="7620489948050853142,7599749054079241494,7598556814107479318"></div>
       </article>
       <article class="case fade">
         <div class="label">IQ Option · Fintech · 2022–2025</div>
@@ -294,7 +294,7 @@
           <dt>What I made</dt><dd>I'm building organic social from zero on LinkedIn, TikTok, Instagram and YouTube, leading UGC strategy, and making skits, tutorials, motion graphics and animation.</dd>
         </dl>
         <div class="nums"><div><b>4</b><span>platforms</span></div><div><b>0 → 1</b><span>organic strategy</span></div></div>
-        <div class="clips" data-ids="7706918198242757910,DejjNvtNNqZ,7706572105940290838"></div>
+        <div class="clips" data-ids="Derd1x9NcTr,7706858126942702870,De9hgr2tjJC"></div>
       </article>
     </div>
     <a href="portfolio/" class="morelink fade">View the full portfolio →</a>
@@ -386,13 +386,14 @@
   // videos: curated picks, play while on screen
   const track = document.getElementById('reelTrack');
   const byId = {}; (window.UGC || []).forEach(v => byId[v.id] = v);
-  const pickIds = ['7706918198242757910', '7636841323512794390', 'DejjNvtNNqZ', 'DPCIF-Vgi-5', '7613488048730393878', 'DdrNuelMa_D'];
+  const pickIds = ['7706918198242757910', '7636841323512794390', 'DPCIF-Vgi-5', 'DejjNvtNNqZ', '7623760635150486806', '7551057723706592544',
+    'DdrNuelMa_D', '7611552059304709398', '7556205655204449558', 'Dfml1_xxPa4', '7602292162457324803', '7577164970048130306'];
   const picks = pickIds.map(id => byId[id]).filter(Boolean);
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const plat = v => v.platform === 'tiktok' ? 'TikTok' : 'Instagram';
   track.innerHTML = picks.map(v => `
     <a class="card" href="ugc/" data-id="${esc(v.id)}">
-      <img src="ugc/media/${esc(v.id)}.jpg" alt="" loading="lazy">
+      <img src="ugc/media/${esc(v.id)}-cover.jpg" alt="" loading="lazy">
       <video muted playsinline loop preload="none"></video>
       <span class="shade"></span><span class="tag">${esc(v.brand)} · ${plat(v)}</span>
       <span class="info"><span class="t">${esc(v.hook)}</span></span>
@@ -408,7 +409,7 @@
 
   // clips inside case studies
   document.querySelectorAll('.clips').forEach(box => {
-    box.innerHTML = box.dataset.ids.split(',').filter(id => byId[id]).map(id => `<a href="${esc(byId[id].url)}" target="_blank" rel="noopener" aria-label="${esc(byId[id].hook)}"><img src="ugc/media/${esc(id)}.jpg" alt="" loading="lazy"></a>`).join('');
+    box.innerHTML = box.dataset.ids.split(',').filter(id => byId[id]).map(id => `<a href="${esc(byId[id].url)}" target="_blank" rel="noopener" aria-label="${esc(byId[id].hook)}"><img src="ugc/media/${esc(id)}-cover.jpg" alt="" loading="lazy"></a>`).join('');
   });
 
   // fade in
