@@ -98,7 +98,13 @@
     .exp p { color: var(--body); font-size: .94rem; }
     .now { display: inline-flex; align-items: center; gap: 6px; font-family: var(--mono); font-size: .62rem; letter-spacing: .1em; text-transform: uppercase; color: var(--body); margin-left: 10px; vertical-align: 3px; }
     .now::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--rec); animation: blink 1.2s infinite; }
-    @media (max-width: 760px) { .exp li { grid-template-columns: 1fr; gap: 4px; } }
+    .exp li.promo-top { border-bottom: 0; padding-bottom: 8px; }
+    .exp li.promo-top > div, .exp li.promo-bottom > div { position: relative; padding-left: 24px; }
+    .exp li.promo-top > div::before, .exp li.promo-bottom > div::before { content: ""; position: absolute; left: 0; top: 12px; width: 10px; height: 10px; border-radius: 50%; background: var(--ink); }
+    .exp li.promo-bottom > div::before { background: var(--paper); box-shadow: inset 0 0 0 1.5px var(--ink); }
+    .exp li.promo-top > div::after { content: ""; position: absolute; left: 4.5px; top: 24px; bottom: -42px; border-left: 1.5px dashed var(--muted); }
+    .exp li.promo-top:hover, .exp li.promo-bottom:hover { padding-left: 4px; }
+    @media (max-width: 760px) { .exp li { grid-template-columns: 1fr; gap: 4px; } .exp li.promo-top > div::after { display: none; } }
 
     /* ai (menu style) */
     .menu { background: var(--wash); border-radius: 24px; padding: 56px; display: grid; grid-template-columns: 1fr 1.3fr; gap: 48px; }
@@ -318,8 +324,8 @@
       <li><span class="when">2026 – Now</span><div><h3>Co-Founder</h3><div class="co">Girls in Beta, AI automation studio</div></div><p>Building AI automations, dashboards and reporting systems for marketing agencies and brands.</p></li>
       <li><span class="when">Aug 2025 – Sep 2026</span><div><h3>Creator &amp; Social Media Manager</h3><div class="co">Supernormal, Stockholm</div></div><p>Built the creator program from zero to 40+ creators, concepted, shot and edited 25+ TikToks, and hosted community events in Stockholm and London.</p></li>
       <li><span class="when">Feb – Sep 2025</span><div><h3>Social Media &amp; Creative Content Manager</h3><div class="co">Honestly Pure Beauty, Stockholm</div></div><p>Ran Instagram, TikTok and Meta ads with the founders and tripled Reel reach in two months.</p></li>
-      <li><span class="when">Jan 2024 – Feb 2025</span><div><h3>Global Influencer &amp; Social Media Specialist</h3><div class="co">IQ Option, Limassol</div></div><p>Promoted from assistant. Ran influencer collaborations and Meta and TikTok campaigns for six markets, each with its own creative.</p></li>
-      <li><span class="when">Aug 2022 – Jan 2024</span><div><h3>Social Media Management Assistant</h3><div class="co">IQ Option, Limassol</div></div><p>Planned and published 20+ posts and stories a week across global markets, with every piece cleared by compliance.</p></li>
+      <li class="promo-top"><span class="when">Jan 2024 – Feb 2025</span><div><h3>Global Influencer &amp; Social Media Specialist</h3><div class="co">IQ Option, Limassol</div></div><p>Promoted from assistant. Ran influencer collaborations and Meta and TikTok campaigns for six markets, each with its own creative.</p></li>
+      <li class="promo-bottom"><span class="when">Aug 2022 – Jan 2024</span><div><h3>Social Media Management Assistant</h3><div class="co">IQ Option, Limassol</div></div><p>Planned and published 20+ posts and stories a week across global markets, with every piece cleared by compliance.</p></li>
     </ul>
   </div>
 </section>
@@ -349,8 +355,8 @@
   <div class="wrap about">
     <div class="fade">
       <div class="label" style="margin-bottom: 16px;">About</div>
-      <p class="big">Before social, I was a journalist and a teacher.</p>
-      <p class="story">I studied journalism and had my first bylines in TV Guide Magazine before I graduated. Teaching taught me to explain things simply. Both still shape every script and brief I write.</p>
+      <p class="big">Before social, I was a journalist and a tutor.</p>
+      <p class="story">I studied journalism and had my first bylines in TV Guide Magazine before I graduated. Tutoring taught me to explain things simply. Both still shape every script and brief I write.</p>
     </div>
     <ul class="facts fade">
       <li><span class="label">Based in</span><span>Stockholm, open to relocation</span></li>
