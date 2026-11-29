@@ -328,7 +328,8 @@
   $('#stats').innerHTML = [['120+', 'videos shot and edited by me, in-house and for agencies'], ['80+', 'creator partnerships run end to end'], [new Set(V.map((v) => v.format)).size, 'formats, from skits to street interviews'], [3, 'industries: premium beauty, fintech and AI tech']]
     .map(([n, t]) => `<div class="stat"><div class="n">${n}</div><div class="k">${t}</div></div>`).join('');
   const brands = {}; V.forEach((v) => { brands[v.brand] = (brands[v.brand] || 0) + 1; });
-  $('#brands').innerHTML += Object.entries(brands).filter(([b]) => b !== 'Personal').sort((a, b) => b[1] - a[1]).map(([b, n]) => `<span class="b">${esc(b)}<small>${n} videos</small></span>`).join('');
+  $('#brands').innerHTML += Object.entries(brands).filter(([b]) => b !== 'Personal').sort((a, b) => b[1] - a[1]).map(([b, n]) => `<span class="b">${esc(b)}<small>${n} videos</small></span>`).join('')
+    + ['Honestly Pure Beauty'].filter((b) => !brands[b]).map((b) => `<span class="b">${esc(b)}</span>`).join('');
 
   // rotating verb
   const verbs = ['explain.', 'convert.', 'get laughs.', 'get saved.', 'sell.'];
