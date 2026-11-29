@@ -407,10 +407,7 @@
     </a>`).join('');
   const start = c => { const vid = c.querySelector('video'); if (!vid.src) vid.src = 'ugc/media/prev/' + c.dataset.id + '.mp4'; vid.play().then(() => c.classList.add('playing')).catch(() => {}); };
   const stop = c => { c.classList.remove('playing'); c.querySelector('video').pause(); };
-  if (!reduce && 'IntersectionObserver' in window) {
-    const vio = new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? start(e.target) : stop(e.target)), { threshold: 0.6 });
-    track.querySelectorAll('.card').forEach(c => vio.observe(c));
-  } else if (matchMedia('(hover: hover)').matches) {
+  if (!reduce && matchMedia('(hover: hover)').matches) {
     track.querySelectorAll('.card').forEach(c => { c.addEventListener('mouseenter', () => start(c)); c.addEventListener('mouseleave', () => stop(c)); });
   }
 
