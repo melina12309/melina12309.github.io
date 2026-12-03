@@ -437,5 +437,20 @@
     document.querySelectorAll('.fade').forEach(el => el.classList.add('in'));
   }
 </script>
+<script>
+  document.querySelectorAll('a[href^="mailto:"]').forEach((a) => {
+    a.addEventListener('click', () => {
+      const email = a.getAttribute('href').slice(7);
+      if (!navigator.clipboard) return;
+      navigator.clipboard.writeText(email).then(() => {
+        if (a.dataset.copied) return;
+        a.dataset.copied = '1';
+        const label = a.textContent;
+        a.textContent = 'Email copied!';
+        setTimeout(() => { a.textContent = label; delete a.dataset.copied; }, 2000);
+      }).catch(() => {});
+    });
+  });
+</script>
 </body>
 </html>
