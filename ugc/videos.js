@@ -859,7 +859,7 @@ window.UGC = [
   "likes": 14,
   "dur": 80,
   "ts": 1792154482,
-  "hookPick": 2,
+  "hookPick": 1,
   "hero": 0,
   "star": 1,
   "confirm": false
@@ -1075,7 +1075,7 @@ window.UGC = [
   "likes": 3,
   "dur": 17,
   "ts": 1744092900,
-  "hookPick": 1,
+  "hookPick": 2,
   "hero": 0,
   "star": 1,
   "confirm": true
