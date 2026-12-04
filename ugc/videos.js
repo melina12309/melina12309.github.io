@@ -174,7 +174,7 @@ window.UGC = [
   "likes": 97,
   "dur": 118,
   "ts": 1772653328,
-  "hookPick": 4,
+  "hookPick": 3,
   "hero": 1,
   "star": 1,
   "confirm": false,
@@ -577,24 +577,6 @@ window.UGC = [
   "platform": "tiktok"
  },
  {
-  "id": "7577164970048130306",
-  "account": "melclientele",
-  "url": "https://www.tiktok.com/@melclientele/video/7577164970048130306",
-  "brand": "Heyflow",
-  "format": "skit",
-  "hook": "When he's breaking up with me but I just posted a TikTok",
-  "about": "Well, well, well 💅🏼📲",
-  "views": 872,
-  "likes": 47,
-  "dur": 10,
-  "ts": 1764196203,
-  "hookPick": 1,
-  "hero": 0,
-  "star": 0,
-  "confirm": false,
-  "platform": "tiktok"
- },
- {
   "id": "7636841323512794390",
   "account": "supernormal_app",
   "url": "https://www.tiktok.com/@supernormal_app/video/7636841323512794390",
@@ -877,7 +859,7 @@ window.UGC = [
   "likes": 14,
   "dur": 80,
   "ts": 1792154482,
-  "hookPick": 3,
+  "hookPick": 2,
   "hero": 0,
   "star": 1,
   "confirm": false
@@ -1057,7 +1039,7 @@ window.UGC = [
   "likes": 9,
   "dur": 78,
   "ts": 1790264789,
-  "hookPick": 7,
+  "hookPick": 6,
   "hero": 0,
   "star": 1,
   "confirm": false
@@ -1093,7 +1075,7 @@ window.UGC = [
   "likes": 3,
   "dur": 17,
   "ts": 1744092900,
-  "hookPick": 2,
+  "hookPick": 1,
   "hero": 0,
   "star": 1,
   "confirm": true
@@ -1453,7 +1435,7 @@ window.UGC = [
   "likes": 19,
   "dur": 59,
   "ts": 1795704468,
-  "hookPick": 5,
+  "hookPick": 4,
   "hero": 0,
   "star": 1,
   "confirm": true
@@ -1471,7 +1453,7 @@ window.UGC = [
   "likes": 34,
   "dur": 12,
   "ts": 1795520175,
-  "hookPick": 6,
+  "hookPick": 5,
   "hero": 0,
   "star": 1,
   "confirm": true
